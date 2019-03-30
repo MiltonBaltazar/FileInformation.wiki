@@ -9,3 +9,5 @@ Al seleccionar cualquier archivo o directorio, se mostrará su información en l
  - Fecha y hora de modificación
 
 Los únicos datos que se pueden modificar son la fecha y hora de creación y modificación
+
+![File Information](http://neptunolab.com/wp-content/uploads/2019/03/FileInfo-1.png)
